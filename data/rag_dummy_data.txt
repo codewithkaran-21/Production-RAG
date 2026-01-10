@@ -1,0 +1,171 @@
+DOCUMENT TITLE: RAG DUMMY KNOWLEDGE BASE
+VERSION: 1.0
+LAST UPDATED: 2026-01-01
+AUTHOR: Synthetic Data Generator
+
+------------------------------------------------------------
+SECTION 1: COMPANY OVERVIEW
+------------------------------------------------------------
+
+Acme Intelligence Solutions is a fictional technology company founded in 2018.
+The company specializes in artificial intelligence, machine learning platforms,
+data analytics, and enterprise automation tools. Acme Intelligence operates
+globally with offices in India, the United States, Germany, and Singapore.
+
+The primary mission of Acme Intelligence is to democratize artificial intelligence
+by providing scalable, affordable, and secure AI-powered products to businesses
+of all sizes. The company strongly emphasizes ethical AI practices, data privacy,
+and model transparency.
+
+------------------------------------------------------------
+SECTION 2: PRODUCT CATALOG
+------------------------------------------------------------
+
+Product Name: AcmeSearch Pro
+Category: AI Search Engine
+Description:
+AcmeSearch Pro is a semantic search engine that leverages transformer-based
+language models to retrieve contextually relevant documents instead of relying
+solely on keyword matching.
+
+Key Features:
+- Vector-based document indexing
+- Multi-language support
+- Hybrid search (keyword + semantic)
+- Role-based access control
+- Audit logging
+
+Product Name: AcmeVision AI
+Category: Computer Vision Platform
+Description:
+AcmeVision AI enables organizations to build, deploy, and monitor computer vision
+models for image classification, object detection, and video analytics.
+
+------------------------------------------------------------
+SECTION 3: TECHNICAL DOCUMENTATION
+------------------------------------------------------------
+
+Embedding Generation:
+All documents are converted into embeddings using a sentence transformer model.
+The default embedding dimension is 768. Each chunk of text is normalized before
+being stored in the vector database.
+
+Chunking Strategy:
+Documents are split into chunks of 500 tokens with an overlap of 50 tokens.
+This overlap helps preserve context across chunk boundaries and improves
+retrieval accuracy.
+
+Vector Database:
+The system supports FAISS, ChromaDB, Pinecone, and Weaviate as backend vector
+stores. Indexing is performed using cosine similarity.
+
+------------------------------------------------------------
+SECTION 4: FREQUENTLY ASKED QUESTIONS (FAQ)
+------------------------------------------------------------
+
+Q: What is Retrieval-Augmented Generation (RAG)?
+A: RAG is a technique that combines information retrieval with large language
+models to generate more accurate and context-aware responses.
+
+Q: Why use embeddings instead of keyword search?
+A: Embeddings capture semantic meaning, allowing the system to retrieve relevant
+information even when exact keywords are not present.
+
+Q: Can RAG systems hallucinate?
+A: Yes, but hallucinations are reduced by grounding responses in retrieved
+documents.
+
+------------------------------------------------------------
+SECTION 5: INTERNAL POLICIES
+------------------------------------------------------------
+
+Data Privacy Policy:
+All customer data must be encrypted at rest and in transit. No customer data
+may be used for training models without explicit consent.
+
+Access Control Policy:
+Employees are granted the minimum level of access required to perform their
+job functions. Access reviews are conducted quarterly.
+
+Model Deployment Policy:
+All models must pass bias evaluation, performance benchmarks, and security
+scanning before production deployment.
+
+------------------------------------------------------------
+SECTION 6: AI & MACHINE LEARNING NOTES
+------------------------------------------------------------
+
+Supervised learning requires labeled datasets, whereas unsupervised learning
+discovers hidden patterns in unlabeled data.
+
+Large Language Models (LLMs) are typically trained on billions of tokens and
+require substantial computational resources, often involving GPU or TPU clusters.
+
+Fine-tuning adapts a pretrained model to a specific domain, while prompt
+engineering modifies model behavior without retraining.
+
+------------------------------------------------------------
+SECTION 7: SYSTEM LOGS (SYNTHETIC)
+------------------------------------------------------------
+
+[2025-11-02 10:14:32] INFO  VectorIndex initialized successfully
+[2025-11-02 10:14:35] INFO  Document ingestion started
+[2025-11-02 10:14:41] WARN  Document chunk exceeded recommended size
+[2025-11-02 10:14:50] INFO  1,248 embeddings stored
+[2025-11-02 10:15:02] ERROR Embedding service timeout after 30 seconds
+
+------------------------------------------------------------
+SECTION 8: RANDOM KNOWLEDGE BASE
+------------------------------------------------------------
+
+The Eiffel Tower was completed in 1889 and stands approximately 330 meters tall.
+It was initially criticized by artists and intellectuals before becoming one
+of the most recognizable landmarks in the world.
+
+Water boils at 100 degrees Celsius at sea level, but the boiling point decreases
+with altitude due to lower atmospheric pressure.
+
+------------------------------------------------------------
+SECTION 9: SOFTWARE ENGINEERING GUIDELINES
+------------------------------------------------------------
+
+Clean code emphasizes readability, simplicity, and maintainability.
+Functions should ideally perform a single responsibility.
+
+Version control systems like Git allow multiple developers to collaborate
+efficiently by tracking changes and resolving conflicts.
+
+Continuous Integration (CI) automates testing and validation of code changes.
+
+------------------------------------------------------------
+SECTION 10: CUSTOMER SUPPORT TRANSCRIPTS (DUMMY)
+------------------------------------------------------------
+
+User: My search results are not relevant.
+Support: Please verify that your documents are properly chunked and embedded.
+User: Should I increase chunk overlap?
+Support: Yes, increasing overlap can improve contextual retrieval.
+
+------------------------------------------------------------
+SECTION 11: LEGAL DISCLAIMER
+------------------------------------------------------------
+
+This document is entirely fictional and created for testing purposes only.
+Any resemblance to real companies, products, or individuals is purely coincidental.
+This dataset should not be used for production decision-making.
+
+------------------------------------------------------------
+SECTION 12: EXTENDED FILLER TEXT FOR CHUNK STRESS TESTING
+------------------------------------------------------------
+
+Artificial intelligence continues to evolve rapidly, influencing healthcare,
+finance, education, transportation, and entertainment industries. As models
+become more capable, concerns around alignment, safety, and interpretability
+grow in importance. Researchers are exploring techniques such as reinforcement
+learning from human feedback, constitutional AI, and mechanistic interpretability
+to better understand and control model behavior.
+
+The future of AI systems lies not only in model size but also in better data,
+retrieval mechanisms, and human-AI collaboration.
+
+END OF DOCUMENT
