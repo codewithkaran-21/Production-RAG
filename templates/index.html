@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ title }}</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="card-header">
+                <h1><i class="fas fa-comments"></i> MultiDocChat</h1>
+                <p>Upload your documents and chat with them using AI</p>
+                <span class="badge">v{{ version }}</span>
+            </div>
+            
+            <div class="card-body">
+                <div id="alert" class="alert"></div>
+                
+                <div id="uploadSection" class="upload-section">
+                    <div class="upload-icon">
+                        <i class="fas fa-cloud-upload-alt"></i>
+                    </div>
+                    
+                    <h2>Upload Your Documents</h2>
+                    <p>Supported formats: PDF, DOCX, TXT, PPTX, XLSX</p>
+                    
+                    <div class="file-input-wrapper">
+                        <input type="file" id="fileInput" multiple accept=".pdf,.docx,.txt,.pptx,.xlsx">
+                        <label for="fileInput" class="file-label">
+                            <i class="fas fa-file-upload"></i> Choose Files
+                        </label>
+                    </div>
+                    
+                    <div class="file-name" id="fileName"></div>
+                    
+                    <div class="file-list">
+                        <h3>Selected Files <span id="fileCount">0</span></h3>
+                        <ul id="fileList">
+                            <p class="empty-message">No files selected</p>
+                        </ul>
+                        <button id="clearFilesBtn" class="btn btn-primary" style="margin-top: 1rem;">
+                            <i class="fas fa-trash"></i> Clear All Files
+                        </button>
+                    </div>
+                    
+                    <div id="loading" class="loading">
+                        <div class="spinner"></div>
+                        <p>Processing files...</p>
+                    </div>
+                    
+                    <button id="uploadBtn" class="btn btn-success btn-block">
+                        <i class="fas fa-upload"></i> Upload & Process Documents
+                    </button>
+                    
+                    <div id="sessionInfo" class="session-info fade-in">
+                        <h4><i class="fas fa-key"></i> Session ID</h4>
+                        <p id="sessionId"></p>
+                        <button id="startChatBtn" class="btn btn-light" style="margin-top: 1rem;">
+                            <i class="fas fa-comment"></i> Start Chatting
+                        </button>
+                    </div>
+                </div>
+                
+                <div id="chatContainer" class="chat-container">
+                    <div class="chat-header">
+                        <h3><i class="fas fa-robot"></i> Document Assistant</h3>
+                        <div class="session-badge">
+                            <i class="fas fa-key"></i> Session: <span id="chatSessionId"></span>
+                        </div>
+                    </div>
+                    
+                    <div class="chat-messages" id="chatMessages">
+                        <div class="message assistant">
+                            <div class="avatar">AI</div>
+                            <div class="message-content">
+                                <div class="message-text">
+                                    Hello! I'm your document assistant. I've analyzed your uploaded documents and I'm ready to answer your questions.
+                                </div>
+                                <div class="message-time">Just now</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="chat-input">
+                        <textarea 
+                            id="messageInput" 
+                            placeholder="Ask a question about your documents... (Press Enter to send, Shift+Enter for new line)" 
+                            rows="3"
+                        ></textarea>
+                        <button id="sendMessageBtn" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i> Send
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="/static/js/app.js"></script>
+</body>
+</html>

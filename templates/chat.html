@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ title }}</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="card-header">
+                <h1><i class="fas fa-comments"></i> MultiDocChat</h1>
+                <p>Chat with your documents using AI</p>
+            </div>
+            
+            <div class="card-body">
+                <div id="alert" class="alert"></div>
+                
+                <div id="chatContainer" class="chat-container" style="display: flex;">
+                    <div class="chat-header">
+                        <h3><i class="fas fa-robot"></i> Document Assistant</h3>
+                        <div class="session-badge">
+                            <i class="fas fa-key"></i> Session: <span id="chatSessionId">Loading...</span>
+                        </div>
+                        <button id="newSessionBtn" class="btn btn-light" style="margin-left: auto;">
+                            <i class="fas fa-plus"></i> New Session
+                        </button>
+                    </div>
+                    
+                    <div class="chat-messages" id="chatMessages">
+                        <div class="message assistant">
+                            <div class="avatar">AI</div>
+                            <div class="message-content">
+                                <div class="message-text">
+                                    Welcome to MultiDocChat! I'm ready to help you analyze your documents.
+                                </div>
+                                <div class="message-time">Just now</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="chat-input">
+                        <textarea 
+                            id="messageInput" 
+                            placeholder="Ask a question about your documents... (Press Enter to send, Shift+Enter for new line)" 
+                            rows="3"
+                        ></textarea>
+                        <button id="sendMessageBtn" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i> Send
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="/static/js/app.js"></script>
+    <script>
+        // Chat page specific JavaScript
+        document.addEventListener('DOMContentLoaded', () => {
+            const urlParams = new URLSearchParams(window.location.search);
+            const sessionId = urlParams.get('session');
+            
+            if (sessionId) {
+                document.getElementById('chatSessionId').textContent = sessionId;
+                window.app.sessionId = sessionId;
+            } else {
+                window.location.href = '/';
+            }
+            
+            // New session button
+            document.getElementById('newSessionBtn').addEventListener('click', () => {
+                window.location.href = '/';
+            });
+        });
+    </script>
+</body>
+</html>

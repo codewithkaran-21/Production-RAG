@@ -41,11 +41,19 @@ class DocumentPortalException(Exception):
         super().__init__(self.__str__())
 
     def __str__(self):
-        # Compact, logger-friendly message (no leading spaces)
-        base = f"Error in [{self.file_name}] at line [{self.lineno}] | Message: {self.error_message}"
+        base = (
+            f"Error in [{self.file_name}] "
+            f"at line [{self.line_number}] | "
+            f"Message: {self.error_message}"
+        )
         if self.traceback_str:
             return f"{base}\nTraceback:\n{self.traceback_str}"
         return base
 
     def __repr__(self):
-        return f"DocumentPortalException(file={self.file_name!r}, line={self.lineno}, message={self.error_message!r})"
+        return (
+        f"DocumentPortalException("
+        f"file={self.file_name!r}, "
+        f"line={self.line_number}, "
+        f"message={self.error_message!r})"
+    )

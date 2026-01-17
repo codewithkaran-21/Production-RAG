@@ -1,0 +1,4 @@
+question,answer
+What problem does self-attention solve compared to recurrent neural networks?,"Self-attention allows modeling dependencies between all positions in a sequence with constant path length, avoiding the sequential computation bottleneck present in recurrent neural networks."
+What are the dimensions used in the base Transformer model?,"The base model uses d_model = 512, d_ff = 2048, 8 attention heads, and key and value dimensions of 64 per head."
+How does the Transformer architecture handle long-range dependencies in sequences?,"The Transformer uses self-attention mechanisms that enable direct connections between any two positions in the input sequence, allowing it to capture long-range dependencies effectively."
